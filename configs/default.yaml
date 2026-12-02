@@ -24,12 +24,12 @@ data:
       root: "D:/Anaconda/code/0dataset/scene_class/PatternNet2"
       train_split: train
       test_split: test
-    - name: RSI
-      root: "D:/Anaconda/code/0dataset/scene_class/RSI2"
-      train_split: train
-      test_split: test
     - name: UCM
       root: "D:/Anaconda/code/0dataset/scene_class/UCM2"
+      train_split: train
+      test_split: test
+    - name: RSI
+      root: "D:/Anaconda/code/0dataset/scene_class/RSI2"
       train_split: train
       test_split: test
 
